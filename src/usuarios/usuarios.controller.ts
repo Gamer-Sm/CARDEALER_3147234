@@ -8,8 +8,11 @@ export class UsuariosController {
   constructor(private readonly usuariosService: UsuariosService) {}
 
   @Post()
-  create(@Body() createUsuarioDto: CreateUsuarioDto) {
-    return this.usuariosService.create(createUsuarioDto);
+  create(@Body() body:any) {
+    return this.
+    usuariosService.create(body);
+
+
   }
 
   @Get()

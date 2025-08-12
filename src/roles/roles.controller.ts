@@ -8,8 +8,8 @@ export class RolesController {
   constructor(private readonly rolesService: RolesService) {}
 
   @Post()
-  create(@Body() createRoleDto: CreateRoleDto) {
-    return this.rolesService.create(createRoleDto);
+  create(@Body() body:any) {
+    return this.rolesService.create(body);
   }
 
   @Get()

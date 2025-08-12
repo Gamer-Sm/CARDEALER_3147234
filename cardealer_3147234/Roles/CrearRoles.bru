@@ -5,9 +5,18 @@ meta {
 }
 
 post {
-  url: http://localhost:3010/roles/2
-  body: none
+  url: http://localhost:3010/roles
+  body: json
   auth: inherit
+}
+
+body:json {
+  {
+    "id": 4,
+    "Name": "Celacho",
+    "Description": "Vigilar el Sena",
+    "Permissions": "Vigilante"
+  }
 }
 
 settings {
